@@ -1,1 +1,50 @@
-Welcome to the vaultwarden-for-android wiki!x
+**Vaultwarden for Android** is an unofficial Firefox for Android add-on for a
+self-hosted [Vaultwarden](https://github.com/dani-garcia/vaultwarden) vault. It
+signs in to your own server, unlocks with a PIN, and fills usernames and
+passwords into login pages from a badge in the password field.
+
+> **Unofficial.** Not affiliated with, endorsed by, or connected to the
+> Vaultwarden project or to Bitwarden, Inc. It is a third-party client that
+> speaks the Bitwarden client API a Vaultwarden server implements.
+
+## Status
+
+- The source is at version **0.3.0** (creating, changing and trashing entries).
+- In daily use by its author since 2026-08-29 on release Firefox for Android,
+  from a build signed by Mozilla.
+- **Not listed on addons.mozilla.org.** There is no install button: you build it,
+  have Mozilla sign it for your own use (an *unlisted* signature), and install the
+  file. [[Installing on your phone]] walks through it.
+- Requires Firefox for Android 122 or newer for the install-from-file route.
+  Tested against Vaultwarden 1.37.1.
+- No third-party security audit has been done.
+
+## Where to start
+
+| If you want to … | read |
+|---|---|
+| get it onto your phone | [[Installing on your phone]] |
+| learn what the panel and the badge do | [[Using the add-on]] |
+| know what is protected and what is not | [[Security model]] |
+| know what it cannot do before you rely on it | [[Known limitations]] |
+| find out why something does not work | [[Troubleshooting]] |
+| build, test or change the code | [[Building from source]] |
+
+The [README](https://github.com/steitec/vaultwarden-for-android#readme) and the
+documents in [`docs/`](https://github.com/steitec/vaultwarden-for-android/tree/main/docs)
+are the full reference. This wiki is the shorter, task-oriented way in.
+
+## At a glance
+
+- Sign-in with email and master password, including two-step login by
+  authenticator app or email code.
+- PBKDF2 or Argon2id key derivation, whichever the server asks for.
+- PIN unlock (six or more characters), or an opt-in mode without PIN and idle lock.
+- Autofill badge in a page's password field; entries matched by registrable
+  domain.
+- Offline: the last sync is kept as ciphertext, so the vault stays readable
+  without a network.
+- Locks after 15 minutes idle by default, also when the phone was asleep.
+- Create, change and trash logins, with a password generator.
+- No analytics, no telemetry, no third-party requests. Only your server is
+  contacted.

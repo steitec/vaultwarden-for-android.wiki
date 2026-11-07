@@ -1,0 +1,86 @@
+The add-on's panel opens from Firefox's **⋮ menu**. Firefox for Android has no
+extension toolbar.
+
+## First sign-in
+
+The panel asks for:
+
+- **Server address** — the full `https://` URL of your Vaultwarden server.
+- **Email** and **Master password** of your account.
+- **PIN for unlocking on this device** — six or more characters.
+
+If your account uses two-step login, the next screen asks for a code from your
+**authenticator app** or from **email**. Other methods such as security keys are
+not supported; the panel says so and the sign-in stops there. Enable the
+authenticator-app or email method on your account, or sign in once with a full
+Bitwarden client.
+
+Firefox asks for no further permission during sign-in. The only prompt this
+add-on ever causes is the one at install time.
+
+## Locking and unlocking
+
+- The vault locks after **15 minutes** without use, and also when the phone was
+  asleep longer than that.
+- **Lock** in the settings row locks at once.
+- Unlock with your PIN. The panel warns how many attempts are left. After
+  **five wrong PINs** the PIN is discarded: the panel shows **Sign in again**,
+  where you enter the master password and choose a new PIN. The vault copy on
+  the device is kept.
+
+### Unlocking without a PIN
+
+Off by default. In the settings, **Unlock without a PIN** → **Turn the PIN off**
+changes two things:
+
+- There is no PIN. After every Firefox start, the master password opens the
+  vault.
+- There is no idle lock. The vault stays open until you tap **Lock** or Firefox
+  restarts — anyone holding your unlocked phone can fill your logins.
+
+Nothing extra is written to disk in this mode: the key stays in memory only.
+**Turn the PIN back on** returns to the normal mode with a new PIN. The
+reasoning is in [[Security model]].
+
+## Filling a login
+
+When a page has a visible password field, the add-on draws a **badge** inside
+that field. Tap it and pick an entry; username and password are filled.
+
+- Entries match by **registrable domain**: an entry for `example.com` is offered
+  on `login.example.com` too.
+- If the vault is locked, the badge appears on every login page (a locked vault
+  cannot tell which entries match). Tapping it remembers the request; open the
+  panel from the ⋮ menu and enter your PIN, and the fill happens without a
+  second tap.
+- Without a badge, open the panel and tap the entry there; it fills the current
+  tab.
+- Entries carrying a TOTP secret are marked `TOTP` in the list. Codes are not
+  shown yet.
+
+## Search and sync
+
+The search field at the top filters the list. The header shows when the vault
+was last synced. **Sync now** in the settings fetches the latest state from the
+server. Without a network, the last sync stays readable.
+
+## Creating, changing and deleting entries
+
+- **+** creates a new login; a new entry needs a name and a password. The
+  password generator makes 20-character passwords by default.
+- Changing an entry shows an **empty password field** even when it has a
+  password, because the panel is never told the old one. Leave it empty to keep
+  the stored password; typing one replaces it after a confirmation.
+- Notes, custom fields, a TOTP secret and the folder are kept unchanged when you
+  edit an entry here.
+- **Deleting moves the entry to the trash.** The web vault can restore it; this
+  add-on cannot delete permanently.
+- Writing needs the server. There is no offline queue, so what you see is always
+  what the server confirmed.
+- Entries belonging to an organization can be filled, but changing or deleting
+  them needs the web vault.
+
+## Signing out
+
+**Sign out** in the settings deletes the vault copy on this device after a
+confirmation. The account on the server is not touched.

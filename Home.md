@@ -24,7 +24,7 @@ passwords into login pages from a badge in the password field.
 | If you want to … | read |
 |---|---|
 | get it onto your phone | [[Installing on your phone]] |
-| learn what the panel and the badge do | [[Using the add-on]] |
+| learn what the panel and the badge do | [[Everyday use]] |
 | know what is protected and what is not | [[Security model]] |
 | know what it cannot do before you rely on it | [[Known limitations]] |
 | find out why something does not work | [[Troubleshooting]] |

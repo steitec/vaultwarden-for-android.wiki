@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[Installing on your phone]]
-- [[Using the add-on]]
+- [[Everyday use]]
 - [[Security model]]
 - [[Known limitations]]
 - [[Troubleshooting]]

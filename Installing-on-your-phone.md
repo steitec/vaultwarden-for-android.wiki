@@ -83,7 +83,7 @@ Use the first one.
    wrongly signed file would have been refused as "corrupt" in step 6, so getting
    here is the signature check.
 
-Then continue with [[Using the add-on]].
+Then continue with [[Everyday use]].
 
 ## Updating
 

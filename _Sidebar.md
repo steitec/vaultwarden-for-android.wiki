@@ -11,5 +11,6 @@
 **Links**
 
 - [README (reference)](https://github.com/steitec/vaultwarden-for-android#readme)
+- [Changelog](https://github.com/steitec/vaultwarden-for-android/blob/main/CHANGELOG.md)
 - [Security policy](https://github.com/steitec/vaultwarden-for-android/blob/main/SECURITY.md)
 - [Issues](https://github.com/steitec/vaultwarden-for-android/issues)

@@ -11,8 +11,9 @@ passwords into login pages from a badge in the password field.
 
 - The source is at version **0.3.3** (creating, changing and trashing entries;
   fills a username dropdown; fields stay reachable above the on-screen
-  keyboard). Every manual check passed on release Firefox 160
-  with the signed build on 2026-11-22.
+  keyboard). Every manual check passed on release Firefox 160 with the signed
+  0.3.2 on 2026-11-22. What changed in each version is in the
+  [changelog](https://github.com/steitec/vaultwarden-for-android/blob/main/CHANGELOG.md).
 - In daily use by its author since 2026-08-29 on release Firefox for Android,
   from a build signed by Mozilla.
 - **Not listed on addons.mozilla.org.** There is no install button: you build it,
@@ -32,6 +33,7 @@ passwords into login pages from a badge in the password field.
 | know what it cannot do before you rely on it | [[Known limitations]] |
 | find out why something does not work | [[Troubleshooting]] |
 | build, test or change the code | [[Building from source]] |
+| see what changed in each version | [Changelog](https://github.com/steitec/vaultwarden-for-android/blob/main/CHANGELOG.md) |
 
 The [README](https://github.com/steitec/vaultwarden-for-android#readme) and the
 documents in [`docs/`](https://github.com/steitec/vaultwarden-for-android/tree/main/docs)

@@ -27,6 +27,7 @@
 | Tapping the badge does nothing | Several entries match the page, and Android does not let the add-on open its panel to choose. Open it from the ⋮ menu and tap the entry, or delete the duplicate. While locked, nothing visible on the tap is normal: unlock within two minutes and the page is filled. |
 | Password filled, login still fails | The username is a dropdown and the entry's username is not exactly one of its options, so it was left alone. Choose it yourself, or make the username match. |
 | "The server could not save this change (status 422)." | Vaultwarden 1.37.4 or later with an add-on older than 0.3.2. Update the add-on. |
+| In the editor, the password field or the save button is behind the keyboard and cannot be scrolled to | An add-on older than 0.3.3. Update it; until then, close the keyboard with the back gesture and scroll. |
 | "This entry could not be decrypted, so there is nothing to fill." | The add-on could not decrypt this one entry with your keys; the rest of the vault is unaffected. Open the entry in the web vault to check it. |
 | "Sign in again" instead of the PIN pad | Five wrong PINs discarded the PIN. Enter the master password and choose a new PIN on the same screen. In the mode without PIN this screen is normal after every Firefox start. |
 | Without a PIN, the master password is asked for after every screen-off | Android ends Firefox in the background. Set Firefox's battery setting from Restricted to Unrestricted or Optimized. |

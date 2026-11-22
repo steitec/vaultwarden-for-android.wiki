@@ -9,8 +9,9 @@ passwords into login pages from a badge in the password field.
 
 ## Status
 
-- The source is at version **0.3.2** (creating, changing and trashing entries;
-  fills a username dropdown). Every manual check passed on release Firefox 160
+- The source is at version **0.3.3** (creating, changing and trashing entries;
+  fills a username dropdown; fields stay reachable above the on-screen
+  keyboard). Every manual check passed on release Firefox 160
   with the signed build on 2026-11-22.
 - In daily use by its author since 2026-08-29 on release Firefox for Android,
   from a build signed by Mozilla.

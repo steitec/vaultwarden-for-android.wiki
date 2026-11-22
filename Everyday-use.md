@@ -39,6 +39,10 @@ changes two things:
   restarts — anyone holding your unlocked phone can fill your logins.
 
 Nothing extra is written to disk in this mode: the key stays in memory only.
+So whenever Android ends Firefox in the background, the next start asks for the
+master password. With Firefox's battery setting on **Restricted** (Android
+Settings → Apps → Firefox → Battery) that happens within minutes of the screen
+going off; set it to **Unrestricted** or **Optimized** if you use this mode.
 **Turn the PIN back on** returns to the normal mode with a new PIN. The
 reasoning is in [[Security model]].
 
@@ -51,10 +55,17 @@ that field. Tap it and pick an entry; username and password are filled.
   on `login.example.com` too.
 - If the vault is locked, the badge appears on every login page (a locked vault
   cannot tell which entries match). Tapping it remembers the request; open the
-  panel from the ⋮ menu and enter your PIN, and the fill happens without a
-  second tap.
+  panel from the ⋮ menu and unlock — PIN or master password — within two
+  minutes, and the fill happens without a second tap. Nothing visible happens
+  on the tap itself; Android does not let an add-on open its panel.
+- If **several entries** match the page, tapping the badge does nothing
+  visible, for the same reason: the choice needs the panel. Open it from the ⋮
+  menu and tap the entry.
 - Without a badge, open the panel and tap the entry there; it fills the current
   tab.
+- A username **dropdown** (e.g. FRITZ!Box with FRITZ!Benutzer) is set when the
+  entry's username is exactly one of its options; otherwise it is left alone
+  and only the password is filled.
 - Entries carrying a TOTP secret are marked `TOTP` in the list. Codes are not
   shown yet.
 

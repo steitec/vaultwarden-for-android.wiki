@@ -24,9 +24,12 @@
 |---|---|
 | No badge on a login page | No visible password field yet (email-first login), a `http://[::1]` page, or the field sits in an iframe. Open the panel and tap the entry. See [[Known limitations]]. |
 | Badge on a page with no matching entry | The vault is locked; a locked vault shows the badge on every login page. |
-| Password filled, login still fails | The username is a dropdown, which is never filled. Choose it yourself. |
+| Tapping the badge does nothing | Several entries match the page, and Android does not let the add-on open its panel to choose. Open it from the ⋮ menu and tap the entry, or delete the duplicate. While locked, nothing visible on the tap is normal: unlock within two minutes and the page is filled. |
+| Password filled, login still fails | The username is a dropdown and the entry's username is not exactly one of its options, so it was left alone. Choose it yourself, or make the username match. |
+| "The server could not save this change (status 422)." | Vaultwarden 1.37.4 or later with an add-on older than 0.3.2. Update the add-on. |
 | "This entry could not be decrypted, so there is nothing to fill." | The add-on could not decrypt this one entry with your keys; the rest of the vault is unaffected. Open the entry in the web vault to check it. |
 | "Sign in again" instead of the PIN pad | Five wrong PINs discarded the PIN. Enter the master password and choose a new PIN on the same screen. In the mode without PIN this screen is normal after every Firefox start. |
+| Without a PIN, the master password is asked for after every screen-off | Android ends Firefox in the background. Set Firefox's battery setting from Restricted to Unrestricted or Optimized. |
 | "The add-on is not responding." | The background page did not answer. Close the panel and open it again; restart Firefox if it persists. |
 
 ## Seeing the add-on's log

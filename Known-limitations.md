@@ -8,10 +8,10 @@ and [`docs/BACKLOG.md`](https://github.com/steitec/vaultwarden-for-android/blob/
 | Situation | What happens | Workaround |
 |---|---|---|
 | Login asks for the email first, password on a later screen (web.de, Google, Microsoft) | No badge on the first screen, since it has no password field; the second screen usually has no username field left to fill | Open the panel and tap the entry |
-| Username is a dropdown (`<select>`), e.g. FRITZ!Box with FRITZ!Benutzer | Password is filled, dropdown is not — looks like a partial success | Pick the user in the dropdown yourself |
+| Several entries match the page | Tapping the badge does nothing visible: the choice needs the panel, and Android does not let an add-on open it | Open the panel from the ⋮ menu and tap the entry |
+| Username is a dropdown (`<select>`), e.g. FRITZ!Box with FRITZ!Benutzer | Set only when the entry's username is exactly one of its options; not yet tried against a real FRITZ!Box | Make the username match, or pick the user yourself |
 | Page on `http://[::1]` | No badge; a limitation of Manifest V2 match patterns | Open the panel and tap the entry |
 | Entry with a TOTP secret | Marked `TOTP`, but no code is shown | Use your authenticator app |
-| Badge tapped while locked, then unlocked with the master password instead of the PIN | The pending fill is lost | Tap the badge again |
 
 ## Editing
 
@@ -25,14 +25,10 @@ and [`docs/BACKLOG.md`](https://github.com/steitec/vaultwarden-for-android/blob/
 Save-password prompts, Sends, attachments, card and identity items, passkeys,
 more than one account, push sync.
 
-## Not yet verified on a phone
+## Verified on a phone
 
-The automated suites cannot reach these; they still need a run on a real
-device:
+Every manual check — install, PIN and PIN-less unlock, the editor, idle lock,
+React and decoy forms, offline use, the wrong-PIN counter and sign-out — passed
+on release Firefox 160 with the signed 0.3.2 on 2026-11-22. The one item not
+run is the username dropdown against a real FRITZ!Box.
 
-- The full manual checklist on **release** Firefox with the signed build (the
-  complete run of 2026-08-26 was on Nightly).
-- **Unlocking without a PIN**: still PIN-less after a Firefox restart, and still
-  open after a long sleep.
-- **The editor**: create on the phone and fill; edit an entry with notes and
-  find the notes intact; delete and find the entry in the web vault's trash.

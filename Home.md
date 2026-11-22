@@ -9,14 +9,16 @@ passwords into login pages from a badge in the password field.
 
 ## Status
 
-- The source is at version **0.3.0** (creating, changing and trashing entries).
+- The source is at version **0.3.2** (creating, changing and trashing entries;
+  fills a username dropdown). Every manual check passed on release Firefox 160
+  with the signed build on 2026-11-22.
 - In daily use by its author since 2026-08-29 on release Firefox for Android,
   from a build signed by Mozilla.
 - **Not listed on addons.mozilla.org.** There is no install button: you build it,
   have Mozilla sign it for your own use (an *unlisted* signature), and install the
   file. [[Installing on your phone]] walks through it.
-- Requires Firefox for Android 122 or newer for the install-from-file route.
-  Tested against Vaultwarden 1.37.1.
+- Requires Firefox for Android 142 or newer. Tested against Vaultwarden 1.37.4;
+  creating or changing entries on 1.37.4 needs 0.3.2 or later.
 - No third-party security audit has been done.
 
 ## Where to start

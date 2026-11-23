@@ -48,8 +48,17 @@ reasoning is in [[Security model]].
 
 ## Filling a login
 
-When a page has a visible password field, the add-on draws a **badge** inside
-that field. Tap it and pick an entry; username and password are filled.
+When a page has a visible password field, the add-on draws a **badge** at the
+right-hand end of that field. What it shows tells you what a tap will do:
+
+| Badge | Means | A tap |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-fill.png" alt="Password field with a lock badge" width="260"> | **Lock**: exactly one entry matches this page | fills username and password at once |
+| <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-chooser.png" alt="Password field with a lock badge with three dots beside it" width="260"> | **Lock with three dots**: several entries match | needs a choice, see below |
+| <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-unlock.png" alt="Password field with a key badge" width="260"> | **Key**: the vault is locked | remembers the request until you unlock |
+
+No badge means the vault is unlocked and no entry matches the page, or the page
+has no visible password field.
 
 - Entries match by **registrable domain**: an entry for `example.com` is offered
   on `login.example.com` too.

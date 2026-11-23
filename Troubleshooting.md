@@ -6,6 +6,7 @@
 | AMO rejects the upload: version already exists | That version was signed before, in either channel. Bump `version` in `src/manifest.json`. |
 | `npm run package` refuses to run | The working tree has uncommitted changes. Commit or stash first. |
 | No **Install add-on from file** in Settings | The five taps on the logo did not register, or Firefox is older than 122. Tap faster; check the version under About Firefox. |
+| Firefox refuses to install the signed file | Firefox may be older than 142, the minimum the add-on declares. Update Firefox. |
 | Firefox says the file is corrupt | The file is unsigned — probably `web-ext build` output instead of the file from `npm run sign:unlisted`. |
 | The file picker does not show the `.xpi` | Open **Downloads** from the picker's side menu instead of "Recent". |
 | Installed, but not listed under Extensions | An older Firefox that downloaded the file instead of installing it. Check the version. |

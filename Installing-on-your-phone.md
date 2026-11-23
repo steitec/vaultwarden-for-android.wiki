@@ -24,7 +24,8 @@ Use the first one.
 - Node.js 22.23.4 and the repository checked out (see [[Building from source]]).
 - `adb`, if you want to push the file over USB. Any other way of getting a file
   onto the phone works too.
-- Release Firefox for Android (`org.mozilla.firefox`) **122 or newer**.
+- Release Firefox for Android (`org.mozilla.firefox`) **142 or newer**. Installing
+  from a file works from 122 on, but the add-on itself requires 142.
 
 ## Steps
 

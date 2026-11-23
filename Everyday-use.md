@@ -54,7 +54,7 @@ right-hand end of that field. What it shows tells you what a tap will do:
 | Badge | Means | A tap |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-fill.png" alt="End of a password field with a lock badge" width="156"> | **Lock**: exactly one entry matches this page | fills username and password at once |
-| <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-chooser.png" alt="End of a password field with a lock badge with three dots beside it" width="156"> | **Lock with three dots**: several entries match | needs a choice, see below |
+| <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-chooser.png" alt="End of a password field with a lock badge with three dots beside it" width="156"> | **Lock with three dots**: several entries match | opens a list of them under the field |
 | <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-unlock.png" alt="End of a password field with a key badge" width="156"> | **Key**: the vault is locked | remembers the request until you unlock |
 
 No badge means the vault is unlocked and no entry matches the page, or the page
@@ -67,9 +67,15 @@ has no visible password field.
   panel from the ⋮ menu and unlock — PIN or master password — within two
   minutes, and the fill happens without a second tap. Nothing visible happens
   on the tap itself; Android does not let an add-on open its panel.
-- If **several entries** match the page, tapping the badge does nothing
-  visible, for the same reason: the choice needs the panel. Open it from the ⋮
-  menu and tap the entry.
+- If **several entries** match the page, tapping the badge opens a list of
+  them under the password field, with name and username. Tap one and it is
+  filled. A tap anywhere else, or on the badge again, closes the list without
+  filling. Since 0.3.4; before, the tap did nothing visible.
+
+  <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/entry-list.png" alt="A password field with the list of three matching entries open below it: FRITZ!Box admin, FRITZ!Box guest, Old router" width="388">
+
+- Only your own tap counts. A page's script cannot tap the badge for you
+  (since 0.3.4).
 - Without a badge, open the panel and tap the entry there; it fills the current
   tab.
 - A username **dropdown** (e.g. FRITZ!Box with FRITZ!Benutzer) is set when the

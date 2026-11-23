@@ -25,7 +25,7 @@
 |---|---|
 | No badge on a login page | No visible password field yet (email-first login), a `http://[::1]` page, or the field sits in an iframe. Open the panel and tap the entry. See [[Known limitations]]. |
 | Badge on a page with no matching entry | The vault is locked; a locked vault shows the badge on every login page. |
-| Tapping the badge does nothing | Several entries match the page, and Android does not let the add-on open its panel to choose. Open it from the ⋮ menu and tap the entry, or delete the duplicate. While locked, nothing visible on the tap is normal: unlock within two minutes and the page is filled. |
+| Tapping the badge does nothing | While locked, nothing visible on the tap is normal: unlock within two minutes and the page is filled. With several matching entries, an add-on older than 0.3.4 cannot show the choice; update it, or open the panel from the ⋮ menu and tap the entry. |
 | Password filled, login still fails | The username is a dropdown and the entry's username is not exactly one of its options, so it was left alone. Choose it yourself, or make the username match. |
 | "The server could not save this change (status 422)." | Vaultwarden 1.37.4 or later with an add-on older than 0.3.2. Update the add-on. |
 | In the editor, the password field or the save button is behind the keyboard and cannot be scrolled to | An add-on older than 0.3.3. Update it; until then, close the keyboard with the back gesture and scroll. |

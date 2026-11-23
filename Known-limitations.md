@@ -8,7 +8,6 @@ and [`docs/BACKLOG.md`](https://github.com/steitec/vaultwarden-for-android/blob/
 | Situation | What happens | Workaround |
 |---|---|---|
 | Login asks for the email first, password on a later screen (web.de, Google, Microsoft) | No badge on the first screen, since it has no password field; the second screen usually has no username field left to fill | Open the panel and tap the entry |
-| Several entries match the page | Tapping the badge does nothing visible: the choice needs the panel, and Android does not let an add-on open it | Open the panel from the ⋮ menu and tap the entry |
 | Username is a dropdown (`<select>`), e.g. FRITZ!Box with FRITZ!Benutzer | Set only when the entry's username is exactly one of its options; not yet tried against a real FRITZ!Box | Make the username match, or pick the user yourself |
 | Page on `http://[::1]` | No badge; a limitation of Manifest V2 match patterns | Open the panel and tap the entry |
 | Entry with a TOTP secret | Marked `TOTP`, but no code is shown | Use your authenticator app |
@@ -29,6 +28,8 @@ more than one account, push sync.
 
 Every manual check — install, PIN and PIN-less unlock, the editor, idle lock,
 React and decoy forms, offline use, the wrong-PIN counter and sign-out — passed
-on release Firefox 160 with the signed 0.3.2 on 2026-11-22. The one item not
-run is the username dropdown against a real FRITZ!Box.
+on release Firefox 160 with the signed 0.3.2 on 2026-11-22. The entry list for
+several matches and the check that only your own tap counts passed on Firefox
+161 with the signed 0.3.4 on 2026-11-23. The one item not run is the username
+dropdown against a real FRITZ!Box.
 

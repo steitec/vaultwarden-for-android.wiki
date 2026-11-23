@@ -18,9 +18,10 @@ passwords into login pages from a badge in the password field.
   [changelog](https://github.com/steitec/vaultwarden-for-android/blob/main/CHANGELOG.md).
 - In daily use by its author since 2026-08-29 on release Firefox for Android,
   from a build signed by Mozilla.
-- **Not listed on addons.mozilla.org.** There is no install button: you build it,
-  have Mozilla sign it for your own use (an *unlisted* signature), and install the
-  file. [[Installing on your phone]] walks through it.
+- **Not listed on addons.mozilla.org.** There is no install button: each
+  [release](https://github.com/steitec/vaultwarden-for-android/releases) carries
+  the file signed by Mozilla, which you install from a file. Or build and sign
+  it yourself. [[Installing on your phone]] walks through both.
 - Requires Firefox for Android 142 or newer. Tested against Vaultwarden 1.37.4;
   creating or changing entries on 1.37.4 needs 0.3.2 or later.
 - No third-party security audit has been done.

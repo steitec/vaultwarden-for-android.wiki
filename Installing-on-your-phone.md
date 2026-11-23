@@ -1,13 +1,44 @@
 Release Firefox for Android installs an add-on only if it carries **Mozilla's
 signature**. Being signed is not the same as being *listed* on
 addons.mozilla.org (AMO): an *unlisted* signature makes the add-on installable
-for you and visible to nobody else. That is the route described here.
+for you and visible to nobody else.
+
+## The quick way: download a release
+
+Every [release](https://github.com/steitec/vaultwarden-for-android/releases)
+from 0.3.4 on carries the add-on as a file signed by Mozilla. You need release
+Firefox for Android **142 or newer**, nothing else.
+
+1. **Download** `vaultwarden-for-android-<version>.xpi` from the latest release,
+   on the phone. Firefox saves it to *Downloads*; it does not install an add-on
+   straight from a web link, which is why the next step exists. Optionally check
+   it against the release's `SHA256SUMS` on a computer:
+   `sha256sum -c SHA256SUMS`.
+2. **Install it.** In Firefox: **⋮ → Settings → About Firefox**, tap the Firefox
+   logo **five times**. Back in **Settings → Advanced** there is now **Install
+   add-on from file**. Choose the `.xpi` in *Downloads* and confirm the
+   permission prompt (access to all https sites).
+3. **Check it.** **⋮ → Extensions** lists *Vaultwarden for Android*. The panel
+   opens from the **⋮ menu**; Firefox for Android has no extension toolbar.
+
+Then continue with [[Everyday use]].
+
+What you are trusting: the file is the build of the release's tag plus Mozilla's
+signature, and nobody outside the project has audited it — read the
+[[Security model]] first. It does **not update itself**: watch the repository's
+releases (**Watch → Custom → Releases** on GitHub) and install a new file over
+the old one; your account, PIN and cached vault are kept.
+
+## Building and signing it yourself
+
+For installing a change of your own, or for trusting only what you built. The
+rest of this page is that route.
 
 The complete version, with every pitfall found on the first real walk-through
 (2026-08-29), is
 [`docs/PRIVATE-INSTALL.md`](https://github.com/steitec/vaultwarden-for-android/blob/main/docs/PRIVATE-INSTALL.md).
 
-## The three routes
+### The three routes
 
 | Route | Public? | Installs on release Firefox for Android? |
 |---|---|---|
@@ -17,7 +48,7 @@ The complete version, with every pitfall found on the first real walk-through
 
 Use the first one.
 
-## What you need
+### What you need
 
 - An AMO account with **two-factor authentication** turned on. AMO enforces it
   for developers; without it you never reach the API key page.
@@ -27,7 +58,7 @@ Use the first one.
 - Release Firefox for Android (`org.mozilla.firefox`) **142 or newer**. Installing
   from a file works from 122 on, but the add-on itself requires 142.
 
-## Steps
+### Steps
 
 1. **API keys.** On <https://addons.mozilla.org/developers/addon/api/key/>
    generate a JWT issuer and secret. The secret is shown once. Put both into the
@@ -41,8 +72,14 @@ Use the first one.
 
 2. **Pick a version you have not signed before.** AMO refuses a version number it
    has already seen, in either channel. Bump `version` in `src/manifest.json`
-   if needed. Never change the add-on ID `vaultwarden-android@steitec.net`, it is
-   what ties updates to the installed add-on.
+   if needed.
+
+   **The add-on ID.** `vaultwarden-android@steitec.net` is registered to the
+   maintainer's AMO account, and AMO refuses an upload of it from any other
+   account. Put an ID of your own into `browser_specific_settings.gecko.id`
+   (for example `vaultwarden-android@your-domain.example`) and keep it from then
+   on: it is what ties updates to the installed add-on. Your build is then a
+   separate add-on from the release file, with its own sign-in and storage.
 
 3. **Build and package** (needs a clean working tree, because the source archive
    is made from `HEAD`):
@@ -88,9 +125,10 @@ Then continue with [[Everyday use]].
 
 ## Updating
 
-The add-on does not update itself. Bump the version, repeat steps 3–6 and
-install over the old one: same ID, so the account, PIN and cached vault are
-kept. Downgrades are refused.
+The add-on does not update itself. With the release file, download the new
+one and install it over the old one. Building your own, bump the version,
+repeat steps 3–6 and install over the old one. Either way the ID stays the
+same, so the account, PIN and cached vault are kept. Downgrades are refused.
 
 An `update_url` for automatic updates is possible, but an add-on carrying one
 can never be submitted to the listed channel, so it is not used here.

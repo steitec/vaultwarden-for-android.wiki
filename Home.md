@@ -9,12 +9,13 @@ passwords into login pages from a badge in the password field.
 
 ## Status
 
-- The current release is **[0.3.4](https://github.com/steitec/vaultwarden-for-android/releases/tag/v0.3.4)**
-  (creating, changing and trashing entries; fills a username dropdown; fields
-  stay reachable above the on-screen keyboard; a list to choose from when
-  several entries match). Every manual check passed on release Firefox 160 with
-  the signed 0.3.2 on 2026-11-22, and the new checks for 0.3.4 on Firefox 161
-  on 2026-11-23. Every version is tagged; what changed in each one is in the
+- The current release is **[0.4.0](https://github.com/steitec/vaultwarden-for-android/releases/tag/v0.4.0)**
+  (the badge on the first screen of email-first logins; before that: creating,
+  changing and trashing entries; fills a username dropdown; fields stay
+  reachable above the on-screen keyboard; a list to choose from when several
+  entries match). Every manual check passed on release Firefox 160 with the
+  signed 0.3.2 on 2026-11-22, the checks for 0.3.4 on Firefox 161 on
+  2026-11-23, and those for 0.4.0 on Firefox 161 on 2026-11-27. Every version is tagged; what changed in each one is in the
   [changelog](https://github.com/steitec/vaultwarden-for-android/blob/main/CHANGELOG.md).
 - In daily use by its author since 2026-08-29 on release Firefox for Android,
   from a build signed by Mozilla.
@@ -48,7 +49,8 @@ are the full reference. This wiki is the shorter, task-oriented way in.
   authenticator app or email code.
 - PBKDF2 or Argon2id key derivation, whichever the server asks for.
 - PIN unlock (six or more characters), or an opt-in mode without PIN and idle lock.
-- Autofill badge in a page's password field; entries matched by registrable
+- Autofill badge in a page's password field, and in the email field of an
+  email-first login (username only); entries matched by registrable
   domain.
 - Offline: the last sync is kept as ciphertext, so the vault stays readable
   without a network.

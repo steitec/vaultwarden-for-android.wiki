@@ -58,7 +58,7 @@ right-hand end of that field. What it shows tells you what a tap will do:
 | <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/badge-unlock.png" alt="End of a password field with a key badge" width="156"> | **Key**: the vault is locked | remembers the request until you unlock |
 
 No badge means the vault is unlocked and no entry matches the page, or the page
-has no visible password field.
+has no visible password field (and no marked email field, see below).
 
 - Entries match by **registrable domain**: an entry for `example.com` is offered
   on `login.example.com` too.
@@ -76,6 +76,13 @@ has no visible password field.
 
 - Only your own tap counts. A page's script cannot tap the badge for you
   (since 0.3.4).
+- **Logins that ask for the email first** (Google, Microsoft, Amazon, web.de,
+  GMX, PayPal and others): the badge already appears in the email field on the
+  first screen, and a tap fills the **username only**. Tap "Next" yourself; on
+  the password screen the badge fills the password. This works where the site
+  marks the field as a sign-in name (`autocomplete="username"` or
+  `"webauthn"`), which the big providers do; an unmarked field gets no badge,
+  so newsletter and search fields stay clean. Since 0.4.0.
 - Without a badge, open the panel and tap the entry there; it fills the current
   tab.
 - A username **dropdown** (e.g. FRITZ!Box with FRITZ!Benutzer) is set when the

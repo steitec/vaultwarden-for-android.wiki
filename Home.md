@@ -9,7 +9,10 @@ passwords into login pages from a badge in the password field.
 
 ## Status
 
-- The current release is **[0.4.0](https://github.com/steitec/vaultwarden-for-android/releases/tag/v0.4.0)**
+- **[Install it from addons.mozilla.org](https://addons.mozilla.org/firefox/addon/vaultwarden-for-android/)**:
+  listed since 2026-12-11, version **[1.0.1](https://github.com/steitec/vaultwarden-for-android/releases/tag/v1.0.1)**. Firefox keeps it up to date.
+- 1.0.1 has the same code as
+  **[0.4.0](https://github.com/steitec/vaultwarden-for-android/releases/tag/v0.4.0)**
   (the badge on the first screen of email-first logins; before that: creating,
   changing and trashing entries; fills a username dropdown; fields stay
   reachable above the on-screen keyboard; a list to choose from when several
@@ -19,13 +22,13 @@ passwords into login pages from a badge in the password field.
   [changelog](https://github.com/steitec/vaultwarden-for-android/blob/main/CHANGELOG.md).
 - In daily use by its author since 2026-08-29 on release Firefox for Android,
   from a build signed by Mozilla.
-- **Not listed on addons.mozilla.org.** There is no install button: each
-  [release](https://github.com/steitec/vaultwarden-for-android/releases) carries
-  the file signed by Mozilla, which you install from a file. Or build and sign
-  it yourself. [[Installing on your phone]] walks through both.
+- Each [release](https://github.com/steitec/vaultwarden-for-android/releases)
+  also carries the file signed by Mozilla, for installing from a file; or build
+  and sign it yourself. [[Installing on your phone]] walks through all three ways.
 - Requires Firefox for Android 142 or newer. Tested against Vaultwarden 1.37.4;
   creating or changing entries on 1.37.4 needs 0.3.2 or later.
-- No third-party security audit has been done.
+- No third-party security audit has been done. Mozilla's review for the
+  listing is not one.
 
 ## Where to start
 

@@ -3,11 +3,27 @@ signature**. Being signed is not the same as being *listed* on
 addons.mozilla.org (AMO): an *unlisted* signature makes the add-on installable
 for you and visible to nobody else.
 
-## The quick way: download a release
+## The easy way: addons.mozilla.org
+
+The add-on is
+**[listed on addons.mozilla.org](https://addons.mozilla.org/firefox/addon/vaultwarden-for-android/)**
+since 2026-12-11. You need release Firefox for Android **142 or newer**.
+
+1. Open the link above **in Firefox for Android** and tap **Add to Firefox**.
+2. Confirm the permission prompt (access to all https sites).
+3. **⋮ → Extensions** lists *Vaultwarden for Android*. The panel opens from the
+   **⋮ menu**; Firefox for Android has no extension toolbar.
+
+Then continue with [[Everyday use]]. Firefox installs new versions by itself.
+Mozilla reviews listed add-ons, but that review is not a security audit: read
+the [[Security model]] first.
+
+## From a file: download a release
 
 Every [release](https://github.com/steitec/vaultwarden-for-android/releases)
-from 0.3.4 on carries the add-on as a file signed by Mozilla. You need release
-Firefox for Android **142 or newer**, nothing else.
+from 0.3.4 on carries the add-on as a file signed by Mozilla, for when you would
+rather not install from the store page. From 1.0.1 on it is the same file
+addons.mozilla.org serves. You need release Firefox for Android **142 or newer**.
 
 1. **Download** `vaultwarden-for-android-<version>.xpi` from the latest release,
    on the phone. Firefox saves it to *Downloads*; it does not install an add-on
@@ -25,9 +41,9 @@ Then continue with [[Everyday use]].
 
 What you are trusting: the file is the build of the release's tag plus Mozilla's
 signature, and nobody outside the project has audited it — read the
-[[Security model]] first. It does **not update itself**: watch the repository's
-releases (**Watch → Custom → Releases** on GitHub) and install a new file over
-the old one; your account, PIN and cached vault are kept.
+[[Security model]] first. To update, install a newer file over the old one, or
+install from addons.mozilla.org over it (same add-on ID); your account, PIN and
+cached vault are kept. Downgrades are refused.
 
 ## Building and signing it yourself
 
@@ -43,7 +59,7 @@ The complete version, with every pitfall found on the first real walk-through
 | Route | Public? | Installs on release Firefox for Android? |
 |---|---|---|
 | **Unlisted** — sign only, keep the file yourself | no | **yes**, from a file |
-| Listed, visible | yes | yes, from AMO |
+| Listed, visible | yes | yes, from AMO (this is how the maintainer's build is published) |
 | Listed, then set to "invisible" | no | **no** — invisible also removes the download |
 
 Use the first one.
@@ -125,8 +141,9 @@ Then continue with [[Everyday use]].
 
 ## Updating
 
-The add-on does not update itself. With the release file, download the new
-one and install it over the old one. Building your own, bump the version,
+Installed from addons.mozilla.org, Firefox updates it by itself. With the
+release file, download the new one and install it over the old one, or switch
+to the store version by installing it from addons.mozilla.org. Building your own, bump the version,
 repeat steps 3–6 and install over the old one. Either way the ID stays the
 same, so the account, PIN and cached vault are kept. Downgrades are refused.
 

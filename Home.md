@@ -70,7 +70,14 @@ are the full reference. This wiki is the shorter, task-oriented way in.
 Taken on a phone (the panel in dark mode, with 1.1.0). Every name, username,
 the account email and the server in them are made up.
 
-| | | | |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-login-badge.png" alt="GitHub's login page with a key badge at the end of the password field" width="200"> | <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-vault-list.png" alt="The add-on panel, unlocked: server and account above the status, then the buttons and entries such as Amazon, Bank, Dropbox and eBay, each with a small Edit button" width="200"> | <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-unlock.png" alt="The add-on panel saying the vault is locked, with a PIN field and an Unlock button" width="200"> | <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-editor.png" alt="The editor for a new entry with name, website, username and a generated password" width="200"> |
-| A login page: the badge sits in the password field. A key means the vault is locked. | The panel with the vault list | Unlocking with the PIN | A new entry with a generated password |
+<p>
+  <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-login-badge.png" alt="GitHub's login page with a key badge at the end of the password field" width="180">
+  <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-vault-list.png" alt="The add-on panel, unlocked: server and account above the status, then the buttons and entries such as Amazon, Bank, Dropbox and eBay, each with a small Edit button" width="180">
+  <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-unlock.png" alt="The add-on panel saying the vault is locked, with a PIN field and an Unlock button" width="180">
+  <img src="https://raw.githubusercontent.com/wiki/steitec/vaultwarden-for-android/images/screen-editor.png" alt="The editor for a new entry with name, website, username and a generated password" width="180">
+</p>
+
+1. A login page: the badge sits in the password field. A key means the vault is locked.
+2. The panel with the vault list
+3. Unlocking with the PIN
+4. A new entry with a generated password

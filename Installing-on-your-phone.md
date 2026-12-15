@@ -1,8 +1,3 @@
-Release Firefox for Android installs an add-on only if it carries **Mozilla's
-signature**. Being signed is not the same as being *listed* on
-addons.mozilla.org (AMO): an *unlisted* signature makes the add-on installable
-for you and visible to nobody else.
-
 ## The easy way: addons.mozilla.org
 
 The add-on is

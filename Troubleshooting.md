@@ -23,7 +23,8 @@
 
 | Symptom | Cause |
 |---|---|
-| No badge on a login page | No visible password field and an unmarked email field (email-first login on a site that does not set `autocomplete="username"`, or an add-on older than 0.4.0), a `http://[::1]` page, or the field sits in an iframe. Open the panel and tap the entry. See [[Known limitations]]. |
+| No badge on a login page | No visible password field and an unmarked email field (email-first login on a site that does not set `autocomplete="username"`, or an add-on older than 0.4.0), a plain `http://` page other than `localhost` and `127.0.0.1` (e.g. `http://fritz.box`; use `https://fritz.box`), a `http://[::1]` page, or the field sits in an iframe. Open the panel and tap the entry. See [[Known limitations]]. |
+| "Refusing to fill on an insecure page" | The page is plain `http://`. Nothing is filled there, on purpose. Open it over https. |
 | Badge on a page with no matching entry | The vault is locked; a locked vault shows the badge on every login page. |
 | Tapping the badge does nothing | While locked, nothing visible on the tap is normal: unlock within two minutes and the page is filled. With several matching entries, an add-on older than 0.3.4 cannot show the choice; update it, or open the panel from the ⋮ menu and tap the entry. |
 | Password filled, login still fails | The username is a dropdown and the entry's username is not exactly one of its options, so it was left alone. Choose it yourself, or make the username match. |

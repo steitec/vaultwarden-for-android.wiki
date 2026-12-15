@@ -59,6 +59,11 @@ The add-on asks for access to `https://*/*` plus `http://localhost` and
 `http://127.0.0.1`, because the badge has to appear on login pages before you
 tell it anything. `<all_urls>` is deliberately not requested.
 
+Plain `http://` pages other than those two get no badge and are never filled,
+not even from the panel: on an unencrypted page anyone on the network can read
+what is typed in, or serve a fake page under the same name. That includes
+routers at home such as `http://fritz.box`; open them over https instead.
+
 ## Reporting a vulnerability
 
 Use **Security → Report a vulnerability** on the repository. Please do not open

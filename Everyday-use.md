@@ -84,8 +84,11 @@ has no visible password field (and no marked email field, see below).
   `"webauthn"`), which the big providers do; an unmarked field gets no badge,
   so newsletter and search fields stay clean. Since 0.4.0.
 - Without a badge, open the panel and tap the entry there; it fills the current
-  tab.
-- A username **dropdown** (e.g. FRITZ!Box with FRITZ!Benutzer) is set when the
+  tab. Plain `http://` pages (e.g. `http://fritz.box`) are never filled, from
+  the badge or the panel; open them over https. Only `http://localhost` and
+  `http://127.0.0.1` are exempt.
+- A username **dropdown** (e.g. FRITZ!Box with FRITZ!Benutzer, opened as
+  `https://fritz.box`) is set when the
   entry's username is exactly one of its options; otherwise it is left alone
   and only the password is filled.
 - Entries carrying a TOTP secret are marked `TOTP` in the list. Codes are not

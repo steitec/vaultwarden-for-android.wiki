@@ -96,9 +96,15 @@ has no visible password field (and no marked email field, see below).
 
 ## Search and sync
 
-The search field at the top filters the list. The header shows when the vault
-was last synced. **Sync now** in the settings fetches the latest state from the
-server. Without a network, the last sync stays readable.
+The header shows the server, the account, and below them whether the vault is
+locked and when it was last synced. The search field filters the list.
+
+The vault syncs by itself when you open the panel (or unlock it) and after the
+badge fills a form, at most once a minute. The list you had is shown at once
+and updated when the sync is back; while it runs the header says "Syncing…",
+and if it fails, "Sync failed". **Sync now** in the settings syncs right away
+and shows an error if it cannot. Without a network, the last sync stays
+readable. Since 1.1.0.
 
 ## Creating, changing and deleting entries
 
